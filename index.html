@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+                                            //  Chapter #1 assignment
+
+//Task 1 Write a script to greet your website visitor using JS alert box.
+         alert ("Hello, welcome to my wolrd!");
+      
+//Task 2 Write a script to display following message on your web page:
+         alert ("Error!Please enter a valid password");
+
+//Task 3 Write a script to display following message on your web page: (Hint : Use line break)
+         alert ("Welcome to js Land...  \n happy coding ")
+
+//Task 4 Write a script to display following messages in sequence:
+        alert ("Welcome to js land...")
+        alert ("Happy coding" )
+
+//Task 5 Generate the following message through browser’s developer console:
+        console.log ("Hello...I can run Js throug my web browser's console")
+
+//Task 6 Make use of alerts in your new/existing HTML & CSS project.
+         alert("Hello! Welcome to my webpage. Enjoy your visit!");
+     
+
+//Task 7 Practice placement of <script></script> element in following sections of your project in exercise 6:
+
+a.	Head
+<head>
+<script>
+        alert("Hello! Welcome to my webpage. Enjoy your visit!");
+</script>
+</Head>
+
+b.	Body (before your page’s HTML)
+
+<body>
+<script>
+        alert("Hello! Welcome to my webpage. Enjoy your visit!");
+</script>
+</Body>
+
+c.	Body (inside your page’s HTML)
+
+<body>
+<script>
+        alert("Hello! Welcome to my webpage. Enjoy your visit!");
+</script>
+</body>
+
+d.	Body (after your page’s HTML)
+
+<body>
+<script>
+        alert("Hello! Welcome to my webpage. Enjoy your visit!");
+</script>
+</body>
+                                            <!-- //Chapter # 2 assignment -->
+
+//Task 1 Declare a variable called username.
+    <script>
+        var username = "Ayaz Gul";
+    </script>
+//Task 2 Declare a variable called myName & assign to it a string that represents your Full Name.
+    <script>
+        var myName;
+        myName = "Ayaz Gul Mahar";
+        console.log (myName);
+    </script>
+//Task 3 Write a script to
+
+a. declare a JS variable, titled message
+    <script>
+        var message;
+    </script>    
+
+b. assign “Hello World” to the variable message
+    <script>
+        message = "Hello World";
+    </script>    
+
+c. display the message in alert box
+    <script>
+        alert(message);
+    </script>    
+
+//Task 4 Write a script to save student’s bio data in JS variables and show the data in alert boxes. Example:
+    <script>
+        var name = "Ayaz Gul Mahar";
+        var age = "17 years old";
+        var skill = "Web Application Development"
+        alert(name)
+        alert(age)
+        alert(skill)
+    </script>
+
+//Task 5 Write a script to display the following alert using one JS variable:
+    <script>
+        var pizza = "PIZZA";
+        alert(pizza);
+    	alert(pizza.slice(0, 4));
+    	alert(pizza.slice(0, 3));
+    	alert(pizza.slice(0, 2));
+    	alert(pizza.slice(0, 1));
+    </script>
+        
+//Task 6 Fortune Teller: Why pay a fortuneteller when you can just program your fortune yourself? Store the following into variables: number of children,
+	 partner’s name, geographic location, and job title.
+    <script>
+        var numChildren = no;
+        var partnerName = "No Partner";
+        var geoLocation = "New Karachi City";
+        var jobTitle = "No job";
+	alert("Your fortune: \n" +
+              "You will have " + numChildren + " children. \n" +
+              "Your partner's name will be " + partnerName + ". \n" +
+              "You will live in " + geoLocation + " and work as a " + jobTitle + ".");
+    </script>
+        
+
+//Task 7 Declare a variable called email & assign to it a string that represents your Email Address (e.g. abc@xyz.com). Show the below mentioned message in an alert box. (Hint: use
+	 string concatenation)
+    <script>
+        var email = "xyz@example.com"
+        alert("my email is " + email )
+    </script>
+        
+
+//Task 8 Declare a variable called book & give it the value “Asmarter way to learn JavaScript”. Display the following message in an alert box:
+    <script>
+        var book;
+        book = "A smarter way to learn JavaScript"
+        alert(book)
+    </script>    
+	
+
+//Task 9 Use the variables, declared in exercise 4 & show the details giving meaning to data. Like “My name is Ali Khan”, “I am 17 years old”, “I study in SSUET”, “I take Mobile & Cloud
+	 Computing, Module A classes”
+    <script>
+        var myName = "Ali Khan";
+        var myAge = 17;
+        var myUniversity = "SSUET";
+        var myCourse = "Mobile & Cloud Computing, Module A";
+	alert("My name is " + myName + ".\n" +
+              "I am " + myAge + " years old.\n" +
+              "I study in " + myUniversity + ".\n" +
+              "I take " + myCourse + " classes.");
+    </script>
+        
+
+//Task 10 Write a script to display this in browser through JS
+    <script>
+        document.write("Yay! I can write HTML content through JavaScript");
+    </script>
+        
+
+                                        <!-- //Chapter # 3 assignment -->
+
+//Task 1 Declare a variable called age & assign to it your age. Show your age in an alert box.
+
+    <script>
+        var age ;
+        age = 17;
+        alert ("I am " + age + " year old");
+    </script>
+    
+
+
+//Task 2 Declare & initialize a variable to keep track of how many times a visitor has visited a web page. Show his/her number of visits on your web page. For example: “You
+	 have visited this site N times”.
+    <script>
+        var n = 10;
+        alert("You have visited this site " + n + " times")
+    </script>    
+	
+//Task 3 Declare a variable called birthYear & assign to it your birth year. Show the following message in your browser:
+
+    <script>
+        var birthYear = 2009;
+        document.write("My birth year is " + birthYear + " <br> Data type of my decleard variable");
+    </script>
+        
+
+//Task 4 A visitor visits an online clothing store www.xyzClothing.com . Write a script to store in variables the following information:
+	 a. Visitor’s name
+ 	 b. Product title
+	 c. Quantity i.e. how many products a visitor wants to order Show the following message in your browser: “John Doe ordered 5 T-shirt(s) on XYZ Clothing store”.
+        
+    <script>
+        var visiter = "Ayaz";
+        var product = "T-Shirt";
+        var quant = 5;
+        document.write(visiter + " order " + quant + " " + product + " on XYZ Clothing store");
+    </script> 
+	
+
+                                        <!-- //Chapter # 4 assignment -->
+
+//Task 1 Declare 3 variables in one statement.
+
+    <script>
+        var name = "Ayaz", age = 17, city = "Karachi";
+        alert("Name: " + name + "\nAge: " + age + "\nCity: " + city);
+    </script>
+        
+//Task 2 Declare 5 legal & 5 illegal variable names.
+
+        5 legal veriable
+        var $name ;
+        var name1 ;
+        var _name ;
+        var $name1 ;
+        var my1name ;
+
+        5 illegal
+        var .name ;
+        var ,name ;
+        var ?name ;
+        var 1name ;
+        var 123 ;
+
+//Task 3 Display this in your browser
+    <script>
+        document.write("Rules for naming JS variables <br> Variable names can only contain numbers, $,and _ . <br> For example $my_1stVariable <br> Variables must begin with a letter, $ or _. For example $name, _name or name <br>Variable names are case sensitive <br> Variable names should not be JS keyword")
+    </script>
+        
+                                        <!-- //Chapter # 5-7 assignment -->
+
+//Task 1 Write a program that take two numbers & add them in a new variable. Show the result in your browser.
+
+    <script>
+        var one = 13;
+        var two = 9;
+        var result = one + two ;
+        alert("Sum of "+ one +" and " + two + " is " + result)
+    </script>
+        
+
+//Task 2 Repeat task1 for subtraction, multiplication, division & modulus. E.g.
+
+    <script>
+        var one = 14
+        var two = 6
+        var result = one - two ;
+        alert("Subtraction of "+ one +" and " + two + " is " + result)
+
+        var result = one * two ;
+        alert("multiplication of "+ one +" and " + two + " is " + result)
+
+        var result = one / two ;
+        alert("division of "+ one +" and " + two + " is " + result)
+
+        var result = one % two ;
+        alert("modulus of "+ one +" and " + two + " is " + result)
+    </script>        
+        
+
+//Task 3 Do the following using JS Mathematic Expressions.
+
+    <script>
+        var num;
+       	document.write("Value after variable declaration is: " + num + "<br>");
+    
+    	num = 3;
+    	document.write("Initial value is: " + num + "<br>");
+    
+    	num = ++num;
+    	document.write("Value after increment is: " + num + "<br>");
+    
+    	num = num + 7;
+    	document.write("Value after addition is: " + num + "<br>");
+    
+    	num = --num;
+    	document.write("Value after decrement is: " + num + "<br>");
+    
+    	var remainder = num % 3;
+    	document.write("The remainder is: " + remainder + "<br>");
+    </script>
+    	
+
+//Task 4 Cost of one movie ticket is 600 PKR. Write a script to store ticket price in a variable & calculate the cost of buying 5 tickets to a movie. Example output:
+
+     <div id="output"></div>
+     <script>
+
+    	var ticketPrice = 600;
+    	var totalCost = ticketPrice * 5;
+    	document.getElementById("output").innerHTML = "Total cost to buy 5 tickets to a movie is " + totalCost + " PKR";
+
+     </script>
+
+// Task 5 Write a script to display multiplication table of any number in your browser. E.g.
+
+    <script>
+        var tbl = 6;
+        document.write("Table of 4 <br>")
+        document.write("6 " + "x " + "1 " + "= " + 6*1 + "<br>" );
+        document.write("6 " + "x " + "2 " + "= " + 6*2 + "<br>" );
+        document.write("6 " + "x " + "3 " + "= " + 6*3 + "<br>" );
+        document.write("6 " + "x " + "4 " + "= " + 6*4 + "<br>" );
+        document.write("6 " + "x " + "5 " + "= " + 6*5 + "<br>" );
+        document.write("6 " + "x " + "6 " + "= " + 6*6 + "<br>" );
+        document.write("6 " + "x " + "7 " + "= " + 6*7 + "<br>" );
+        document.write("6 " + "x " + "8 " + "= " + 6*8 + "<br>" );
+        document.write("6 " + "x " + "9 " + "= " + 6*9 + "<br>" );
+        document.write("6 " + "x " + "10 " + "= " + 6*10 + "<br>" );
+    </script>
+//Task 6 The Temperature Converter: It’s hot out! Let’s make a converter based on the steps here.
+
+    <script>
+        var cen = "25C";
+        document.write( cen + " is 77F <br> " )
+        var far = "21.11111C"
+        document.write("70F is "+ far);
+    </script>
+        
+
+// Task 7 Write a program to implement checkout process of a shopping cart system for an e-commerce website. Store the following in variables
+
+    <script>
+        var price1 = 650;
+        var price2 = 250;
+        var qitem1 = 2;
+        var qitem2 = 4;
+        document.write("price of item 1 is " + price1 + "<br>")
+        document.write("quantity of item 1 is " + qitem1 + "<br>")
+        document.write("price of item 2 is " + price2 + "<br>")
+        document.write("quantity of item 2 is " + qitem2 + "<br>")
+        document.write("shipping charges is  150 <br> <br>")
+        var rec = (price1*qitem1)+ (price2 * qitem2)+150;
+        document.write("Total Cost Of Your Order Is "+ rec)
+    </script>
+        
+
+// Task 8 Write a script to take total marks & marks obtained by a student. Compute the percentage & show the result in your browser.
+
+    <script>
+        var totalMarks = 1100;
+        var obtain  = 800;
+        var result = (800 / 1100)*100;
+        document.write("Mark Sheet <br> <br>")
+        document.write("Total Marks is " +totalMarks + "<br>")
+        document.write("Marks Obtain is " +obtain + "<br>")
+        document.write("Percentage is " +result+ "<br>")
+    </script>
+         
+
+//Task 9 Assume we have 10 US dollars & 25 Saudi Riyals. Write a script to convert the total currency to Pakistani Rupees. Perform all calculations in a single expression. (Exchange rates : 1 US Dollar = 104 Pakistani Rupee and 1 Saudi Riyal = 28 Pakistani Rupee)
+
+    <script>
+        var dolar = 1 * 104
+        var riyal = 1 * 28
+        var result = dolar + riyal
+
+        document.write("CURRENCY IN PKR <br><br>")
+        document.write("Total currency in PKR :"+ result)
+    </script>
+        
+
+// Task 10 Write a program to initialize a variable with some number and do arithmetic in following sequence:
+
+    <script>
+        var num = 10;
+        var result = (num + 5) * 10 / 2;
+        alert(result)
+
+    </script>
+        
+// Task 11 The Age Calculator: Forgot how old someone is? Calculate it!
+
+    <script>
+        var current = 2026;
+        var birth = +prompt("Enter your birth year");
+        var age = current - birth ;
+        document.write("Age Calculater <br><br>")
+        document.write("Current year = " + current + "<br>")
+        document.write("Birth year = " + birth + "<br>")
+        document.write("Your Age is  = " + age)
+    </script>
+        
+
+// Task 12 The Geometrizer: Calculate properties of a circle.
+
+      <div id="circleProperties"></div>
+      <script>
+
+         var radius = 5;
+         var pi = 3.142;
+         var circumference = 2 * pi * radius;
+         var area = pi * radius * radius;
+         var circleProperties = "<h2>Circle Properties for Radius " + radius + ":</h2>";
+         circleProperties += "<p>The circumference is: " + circumference.toFixed(2) + "</p>";
+         circleProperties += "<p>The area is: " + area.toFixed(2) + "</p>";
+         document.getElementById("circleProperties").innerHTML = circleProperties;
+
+      </script>
+
+//Task 13 Write a program to take a number in a variable, do the required arithmetic to display the following result in your browser:
+
+    <div id="result"></div>
+    <script>
+
+        var number = 10;
+        var result = ((number + 5) * 10) - 3;
+        document.getElementById("result").innerHTML = "The result of the arithmetic operations is: " + result;
+
+    </script>
+
+//Task 14 What will be the output in variables a, b & result after execution of the following script:
+	 
+    <script>
+        var a = 2, b = 1;
+	    var result = --a - --b + ++b + b--;
+
+        var a = 2, b = 1;
+        var result = --a - --b + ++b + b--;
+    </script>
+        
+
+//Task 15 The Lifetime Supply Calculator: Ever wonder how much a “lifetime supply” of your favorite snack is? Wonder no more.var snak = "Salanty";
+        
+    <script>
+        var age = +prompt("Enter your age");
+
+        var maxage = 50;
+        var maxSnake = 3;
+
+        var remainingYears = maxage - age;
+        var totalSnakes = remainingYears * 365 * maxSnake;
+
+        var favoriteSnake = "Python";
+
+        document.write("Favourite Snake: " + favoriteSnake + "<br>");
+        document.write("Your Age: " + age + "<br>");
+        document.write("Estimated Maximum Age: " + maxage + "<br>");
+        document.write("Amount of Snakes per day: " + maxSnake + "<br>");
+        document.write("You will need " + totalSnakes + " snakes to last you until the ripe old age of " + maxage + "<br>");
+    </script>
+	    
+
+						<!-- //Chapter # 8-11 assignment -->
+
+//Task 1 Write a program that takes input a name from user & greet the user like this:
+
+    <script>
+        var userName = prompt("Please enter your name:");
+        alert("Hello, " + userName + "! Welcome to the website.");
+    </script>
+	    
+//Task 2 Write a program to take input a number from user & display it’s multiplication table on your browser. If user does not enter a new number, multiplication table of 5 should be displayed by
+	 default.
+
+    <script>
+        var num = prompt("Enter a number to display its multiplication table (Leave blank for default 5):");
+
+        if (num === "" || num === null) {
+        num = 5;
+        }
+
+        num = parseInt(num);
+
+        document.write("<h3>Multiplication Table of " + num + ":</h3>");
+        for (var i = 1; i <= 10; i++) {
+        document.write(num + " x " + i + " = " + (num * i) + "<br>");
+        }
+    </script>
+     	
+
+//Task 3 Write a program to take “city” name as input from user. If user enters “Karachi”, welcome the user like this: “Welcome to city of lights”
+
+    <script>
+        var city = prompt("Enter the name of your city:");
+
+        if (city === "Karachi") {
+        document.write("Welcome to the city of lights!");
+        } else {
+        document.write("Welcome to " + city + "!");
+        }
+    </script>
+	    
+
+//Task 4 Write a program to take “gender” as input from user. If the user is male, give the message: Good Morning Sir. If the user is female, give the message: Good Morning Ma’am.
+
+    <script>
+        var gender = prompt("Please enter your gender (male/female):").toLowerCase();
+
+        if (gender === "male") {
+        document.write("Good Morning Sir!");
+        } else if (gender === "female") {
+        document.write("Good Morning Ma'am!");
+        } else {
+        document.write("Hello!");
+        }
+    </script>
+        
+
+//Task 5 Write a program to take input color of road traffic signal from the user & show the message according to this table:
+
+    <script>
+        var signalColor = prompt("Enter the color of the traffic signal (Red, Yellow, Green):").toLowerCase();
+
+        if (signalColor === "red") {
+        document.write("Stop");
+        } else if (signalColor === "yellow") {
+        document.write("Ready to move");
+        } else if (signalColor === "green") {
+        document.write("Move");
+        } else {
+        document.write("Invalid color input. Please enter Red, Yellow, or Green.");
+        }
+    </script>
+        
+
+//Task 6 Write a program to take input max age & current age from user. If the current age is less than or equal to max age, show the message “You are welcome”
+
+    <script>
+        var currentAge = prompt("Enter your current age:");
+        var maxAge = prompt("Enter the maximum age:");
+
+        currentAge = parseInt(currentAge);
+        maxAge = parseInt(maxAge);
+
+        if (currentAge <= maxAge) {
+        document.write("You are welcome");
+        } else {
+        document.write("Sorry, your age exceeds the maximum allowed age.");
+        }
+    </script>
+        
+
+//Task 7 Write a program to take input remaining fuel in car (in litres) from user. If the current fuel is less than 0.25litres, show the message “Please refill the fuel in your car”
+
+    <script>
+        var fuel = prompt("Enter the remaining fuel in your car (in liters):");
+
+        fuel = parseFloat(fuel);
+
+        if (fuel < 0.25) {
+        document.write("Please refill the fuel in your car.");
+        } else {
+        document.write("You have enough fuel to continue your journey.");
+        }
+    </script>
+        
+
+//Task 8 Run this script, & check whether alert message would be displayed or not. Record the outputs. 
+	 a. var a = 4; if (++a === 5){ alert("given condition for variable a is true"); }
+	   TRUE
+	 b. var b = 82; if (b++ === 83){ alert("given condition for variable b is true"); } 
+	   TRUE
+	 c. var c = 12; if (c++ === 13){ alert("condition 1 is true"); } if (c === 13){ alert("condition 2 is true"); } if (++c < 14){ alert("condition 3 is true"); } if(c === 14){ alert("condition 4 is true"); } 
+	   TRUE	
+	 d. var materialCost = 20000; var laborCost = 2000; var totalCost = materialCost + laborCost; if (totalCost === laborCost + materialCost){ alert("The cost equals"); } 
+  	   The Cost Equal
+	 e. if (true){ alert("True"); } if (false){ alert("False"); } 
+	   TRUE
+	 f. if("car" < "cat"){ alert("car is smaller than cat"); }
+	   Car is smaller than cat
+
+//Task 9 Write a program to take input the marks obtained in three subjects & total marks. Compute & show the resulting percentage on your page. Take percentage & compute grade as per following table:
+
+    <script>
+        var subject1 = parseFloat(prompt("Enter marks for Subject 1:"));
+        var subject2 = parseFloat(prompt("Enter marks for Subject 2:"));
+        var subject3 = parseFloat(prompt("Enter marks for Subject 3:"));
+        var totalMarks = parseFloat(prompt("Enter total marks for each subject:"));
+
+        var obtainedMarks = subject1 + subject2 + subject3;
+
+        var percentage = (obtainedMarks / (totalMarks * 3)) * 100;
+
+        document.write("<h3>Result:</h3>");
+        document.write("Total Marks: " + (totalMarks * 3) + "<br>");
+        document.write("Marks Obtained: " + obtainedMarks + "<br>");
+        document.write("Percentage: " + percentage.toFixed(2) + "%<br>");
+
+        var grade, remarks;
+
+        if (percentage >= 90) {
+        grade = "A+";
+        remarks = "Excellent work!";
+        } else if (percentage >= 80) {
+        grade = "A";
+        remarks = "Great job!";
+        } else if (percentage >= 70) {
+        grade = "B";
+        remarks = "Good job!";
+        } else if (percentage >= 60) {
+        grade = "C";
+        remarks = "Satisfactory!";
+        } else if (percentage >= 50) {
+        grade = "D";
+        remarks = "Needs Improvement!";
+        } else {
+        grade = "F";
+        remarks = "Fail, need to work harder!";
+        }
+
+        document.write("Grade: " + grade + "<br>");
+        document.write("Remarks: " + remarks + "<br>");
+    </script>
+
+//Task 10 Write a program to implement checkout process of a shopping cart system for an e-commerce website. Take input from users,
+
+    <script>
+        var item1Name = prompt("Enter the name of item 1:");
+        var item2Name = prompt("Enter the name of item 2:");
+    
+        var item1Price = parseFloat(prompt("Enter the price of " + item1Name + " (in PKR):"));
+        var item2Price = parseFloat(prompt("Enter the price of " + item2Name + " (in PKR):"));
+    
+        var item1Quantity = parseInt(prompt("Enter the ordered quantity of " + item1Name + ":"));
+        var item2Quantity = parseInt(prompt("Enter the ordered quantity of " + item2Name + ":"));
+    
+        var shippingCharges = parseFloat(prompt("Enter the shipping charges (in PKR):"));
+    
+        var totalItem1Cost = item1Price * item1Quantity;
+        var totalItem2Cost = item2Price * item2Quantity;
+        var totalCost = totalItem1Cost + totalItem2Cost + shippingCharges;
+    
+        var discount = 0;
+        if (totalCost > 2000) {
+        discount = totalCost * 0.10;
+        totalCost = totalCost - discount;
+        }
+
+        document.write("<h3>Receipt</h3>");
+        document.write("<p>Item 1: " + item1Name + " (x" + item1Quantity + ") - " + item1Price + " PKR each</p>");
+        document.write("<p>Item 2: " + item2Name + " (x" + item2Quantity + ") - " + item2Price + " PKR each</p>");
+        document.write("<p>Shipping Charges: " + shippingCharges + " PKR</p>");
+        document.write("<p>Total Cost (Before Discount): " + (totalItem1Cost + totalItem2Cost + shippingCharges) + " PKR</p>");
+    
+        if (discount > 0) {
+        document.write("<p>Discount (10%): -" + discount.toFixed(2) + " PKR</p>");
+        }
+    
+        document.write("<p><strong>Final Total: " + totalCost.toFixed(2) + " PKR</strong></p>");
+    </script>
+        
+//Task 11 Guess game: Store a secret number (ranging from 1 to 10) in a variable. Prompt user to guess the secret number.
+
+    <script>
+        var secretNumber = Math.floor(Math.random() * 10) + 1;
+
+        var userGuess = parseInt(prompt("Guess the secret number (between 1 and 10):"));
+
+        if (userGuess === secretNumber) {
+        alert("Bingo! Correct answer");
+        } else if (userGuess === secretNumber + 1 || userGuess === secretNumber - 1) {
+        alert("Close enough to the correct answer");
+        } else {
+        alert("Wrong guess. The secret number was " + secretNumber);
+        }
+    </script>
+	    
+
+//Task 12 Write a program to check whether the given number is divisible by 3. Show the message to the user if the number is divisible by 3.
+
+    <script>
+        var number = parseInt(prompt("Enter a number to check if it's divisible by 3:"));
+        
+        if (number % 3 === 0) {
+        alert("The number " + number + " is divisible by 3.");
+        } else {
+        alert("The number " + number + " is not divisible by 3.");
+        }
+    </script>
+        
+//Task 13 Names & Total scores of two teams are taken as input. Write a program that shows which team has won the game or show if there is a tie. (Team A or Team B)
+
+    <script>
+        var teamA = prompt("Enter the name of Team A:");
+        var teamB = prompt("Enter the name of Team B:");
+    
+        var scoreA = parseInt(prompt("Enter the total score of " + teamA + ":"));
+        var scoreB = parseInt(prompt("Enter the total score of " + teamB + ":"));
+    
+        if (scoreA > scoreB) {
+        alert(teamA + " wins with a score of " + scoreA + "!");
+        } else if (scoreB > scoreA) {
+        alert(teamB + " wins with a score of " + scoreB + "!");
+        } else {
+        alert("It's a tie! Both teams scored " + scoreA + ".");
+        }
+    </script>
+        
+
+//Task 14 Take a string, a number and a Boolean in three variables. Write a program that checks the type of variables & responds accordingly. Like :
+
+    <script>
+        var myString = "Hello, world!";
+        var myNumber = 42;
+        var myBoolean = true;   
+
+        if (typeof myString === "string") {
+        alert("The variable 'myString' is a string.");
+        } else {
+        alert("The variable 'myString' is NOT a string.");
+        }
+
+        if (typeof myNumber === "number") {
+        alert("The variable 'myNumber' is a number.");
+        } else {
+        alert("The variable 'myNumber' is NOT a number.");
+        }
+
+        if (typeof myBoolean === "boolean") {
+        alert("The variable 'myBoolean' is a boolean.");
+        } else {
+        alert("The variable 'myBoolean' is NOT a boolean.");
+        }
+    </script>
+	    
+
+//Task 15 Write a program that checks whether the given input is an even number or an odd number.
+
+    <script>
+        var number = parseInt(prompt("Enter a number to check if it's even or odd:"));
+
+        if (number % 2 === 0) {
+        alert("The number " + number + " is an even number.");
+        } else {
+        alert("The number " + number + " is an odd number.");
+        }
+    </Script>
+        
+
+//Task 16 Weather in Karachi nowadays is too cool, write a program that takes temperature as input and shows a message based on following criteria
+
+
+    <script>
+            var temperature = parseInt(prompt("Enter the current temperature in Karachi:"));
+
+            if (temperature > 40) {
+            alert("It is too hot outside.");
+            } else if (temperature > 30) {
+            alert("The Weather today is Normal.");
+            } else if (temperature > 20) {
+            alert("Today’s Weather is cool.");
+            } else if (temperature > 10) {
+            alert("OMG! Today’s weather is so Cool.");
+            } else {
+            alert("It’s cold outside, stay warm!");
+            }
+    </script>
+        
+
+//Task 17 Write a program to create a calculator for +,-,*, / & % using if statements. Take the following input:
+
+    <script>
+        var firstNumber = parseFloat(prompt("Enter the first number:"));
+        var secondNumber = parseFloat(prompt("Enter the second number:"));
+        var operation = prompt("Enter the operation (+, -, *, /, %):");
+
+        var result;
+
+        if (operation === "+") {
+        result = firstNumber + secondNumber;
+        } else if (operation === "-") {
+        result = firstNumber - secondNumber;
+        } else if (operation === "*") {
+        result = firstNumber * secondNumber;
+        } else if (operation === "/") {
+        if (secondNumber === 0) {
+        result = "Error: Division by zero is not allowed!";
+        } else {
+        result = firstNumber / secondNumber;
+        }
+        } else if (operation === "%") {
+        result = firstNumber % secondNumber;
+        } else {
+        result = "Invalid operation!";
+        }
+
+        alert("Result: " + result);
+    </script>
+        
+
+//Task 18 Write a program that takes user input day name. If the day is Monday, Tuesday, Wednesday, Thursday or Friday, then show “It’s a week day”. If the day is Saturday then show “It’s weekend”. If the day is Sunday then show “Yay! It’s a holiday”.
+
+
+    <script>
+        var day = prompt("Enter the name of the day (e.g., Monday, Tuesday, etc.):").toLowerCase();
+
+        if (day === "monday" || day === "tuesday" || day === "wednesday" || day === "thursday" || day === "friday") {
+        alert("It's a week day");
+        } else if (day === "saturday") {
+        alert("It's weekend");
+        } else if (day === "sunday") {
+        alert("Yay! It's a holiday");
+        } else {
+        alert("Invalid day entered. Please enter a valid day of the week.");
+        }
+    </script>
+        
+
+//Task 19 Write a program that takes input user’s score, if it’s greater than 50, say “You are passed”. Otherwise, show “Try again!”
+
+    <script>
+        var score = parseInt(prompt("Enter your score:"));
+
+        if (score > 50) {
+        alert("You are passed");
+        } else {
+        alert("Try again!");
+        }
+    </script>
+        
+
+//Task 20 Write a program that: a. takes 2 numbers. b. tells whichever number is the greater (higher) number. c. tells if they are equal
+	  Show the output to make sure it works (e.g. "The greater number of 5 and 10 is 10.").
+
+    <script>
+        var number1 = parseFloat(prompt("Enter the first number:"));
+        var number2 = parseFloat(prompt("Enter the second number:"));
+
+        if (number1 > number2) {
+        alert("The greater number of " + number1 + " and " + number2 + " is " + number1 + ".");
+        } else if (number2 > number1) {
+        alert("The greater number of " + number1 + " and " + number2 + " is " + number2 + ".");
+        } else {
+        alert("Both numbers are equal: " + number1 + " and " + number2 + ".");
+        }
+    </script>
+        
+
+//Task 21 The Translator: Write a program that: a. takes 1 input, a language code (e.g. "es", "de", "en") b. tells "Hello, World" for the given language, for atleast 3
+	  languages. It should default to returning English. (Hint: use translate.google.com to check the translation of hello world in different languages)
+
+    <script>
+        var languageCode = prompt("Enter a language code (e.g., 'es', 'de', 'en'):").toLowerCase();
+
+        var greeting;
+    
+        if (languageCode === "es") {
+        greeting = "¡Hola, Mundo!";
+        } else if (languageCode === "de") {
+        greeting = "Hallo, Welt!";
+        } else if (languageCode === "en") {
+        greeting = "Hello, World!";
+        } else {
+        greeting = "Hello, World!";
+        }
+
+        alert(greeting);
+    </script>
+        
+
+//Task 22 Write a program to take input a number & tell whether it’s a positive or negative number.
+
+    <script>
+        var number = parseFloat(prompt("Enter a number:"));
+
+        if (number > 0) {
+        alert("The number is positive.");
+        } else if (number < 0) {
+        alert("The number is negative.");
+        } else {
+        alert("The number is neither positive nor negative.");
+        }
+    </script>
+        
+
+//Task 23 The Pluralizer: Write a program that: a. takes 2 inputs, a noun and a number. b. tells the number and pluralized form, like "5 cats" or "1 dog".
+
+    <script>
+        var noun = prompt("Enter a noun (e.g., dog, cat):");
+        var number = parseInt(prompt("Enter a number:"));
+
+        var pluralNoun = noun;
+        if (number > 1) {
+        if (noun.toLowerCase() === "child") {
+        pluralNoun = "children";
+        } else if (noun.toLowerCase().endsWith("y")) {
+        pluralNoun = noun.slice(0, -1) + "ies";
+        } else {
+        pluralNoun = noun + "s";
+        }
+        }
+
+        alert(number + " " + pluralNoun);
+    </script>
+        
+
+						<!-- //Chapter # 12-13 assignment -->
+
+//Task 1 Write a program to check whether the given input number is divisible by 3 or else show a message “Number is not divisible by 3”.
+
+    <script>
+        var number = parseInt(prompt("Enter a number to check if it's divisible by 3:"));
+        
+        if (number % 3 === 0) {
+        alert("The number " + number + " is divisible by 3.");
+        } else {
+        alert("The number " + number + " is not divisible by 3.");
+        }
+    </script>
+        
+
+//Task 2 Write a program that checks whether the given input is an even number or an odd number.
+
+    <script>
+        var number = parseInt(prompt("Enter a number to check if it's even or odd:"));
+
+        if (number % 2 === 0) {
+        alert("The number " + number + " is an even number.");
+        } else {
+        alert("The number " + number + " is an odd number.");
+        }
+    </script>
+        
+
+//Task 3 Write an if/else statement with the following condition: If the variable age is greater than 18, output "Old enough", otherwise output "Too young".
+
+    <script>
+        var age = prompt("Enter your age:");
+
+        age = parseInt(age);
+
+        if (age > 18) {
+        alert("Old enough");
+        } else {
+        alert("Too young");
+        }
+    </script>
+        
+
+//Task 4 Write a program that prompts the user for their name, and then displays a special greeting to that person if their name is the same as yours. If the name entered by the user is anything other than your name, your code should not produce any output.
+
+    <script>
+        var userName = prompt("What is your name?");
+
+        if (userName === "YourName") {
+        alert("Hello, " + userName + "! Welcome to the site!");
+        }
+    </script>
+        
+
+//Task 5 Write a program to check whether the given input number is divisible by 3 or not by using Switch Case statements. Show a message “Number is not divisible by 3” or “Number is divisible by 3”.
+
+    <script>
+        var number = parseInt(prompt("Enter a number:"));
+
+        switch (number % 3) {
+        case 0:
+            alert("Number is divisible by 3.");
+            break;
+        default:
+            alert("Number is not divisible by 3.");
+            break;
+        }
+    </script>
+        
+
+//Task 6 Write a program that takes a character(number or string) in a variable & checks whether the given input is a number, uppercase letter or lower case letter. (Hint: ASCII codes:- A=65, Z=90, a=97, z=122)
+
+    <script>
+        let ch = prompt("Enter a character:");
+
+        if (ch.length !== 1) {
+        console.log("Please enter only one character.");
+        } else {
+        let ascii = ch.charCodeAt(0);
+
+        if (ascii >= 48 && ascii <= 57) {
+        console.log("The given input is a number.");
+        } 
+        else if (ascii >= 65 && ascii <= 90) {
+        console.log("The given input is an uppercase letter.");
+        } 
+        else if (ascii >= 97 && ascii <= 122) {
+        console.log("The given input is a lowercase letter.");
+        } 
+        else {
+        console.log("The given input is neither a number nor a letter.");
+        }
+        }
+    </script>
+        
+
+//Task 7 Write a program to create a calculator for +, -, *, /, % using switch case statements. (number1, number2 and operator will be input)
+
+    <script>
+        let number1 = Number(prompt("Enter first number:"));
+        let number2 = Number(prompt("Enter second number:"));
+        let operator = prompt("Enter operator (+, -, *, /, %):");
+
+        let result;
+
+        switch (operator) {
+        case "+":
+        result = number1 + number2;
+        console.log("Result:", result);
+        break;
+
+        case "-":
+        result = number1 - number2;
+        console.log("Result:", result);
+        break;
+
+        case "*":
+        result = number1 * number2;
+        console.log("Result:", result);
+        break;
+
+        case "/":
+        if (number2 !== 0) {
+            result = number1 / number2;
+            console.log("Result:", result);
+        } else {
+            console.log("Division by zero is not allowed.");
+        }
+        break;
+
+        case "%":
+        if (number2 !== 0) {
+            result = number1 % number2;
+            console.log("Result:", result);
+        } else {
+            console.log("Modulo by zero is not allowed.");
+        }
+        break;
+
+        default:
+        console.log("Invalid operator.");
+        }
+    </script>
+        
+
+//Task 8 Write a program that takes time as input from user in 24 hours clock format like: 1900 = 7pm. Implement the following case using if, else & else if statements
+
+    <script>
+        let time = parseInt(prompt("Enter time in 24-hour format (e.g., 1900):"));
+
+        let hours = Math.floor(time / 100);
+        let minutes = time % 100;
+
+        if (time < 0 || time > 2359 || minutes >= 60) {
+        console.log("Invalid time format.");
+        }
+        else if (hours === 0) {
+        console.log(`12:${minutes.toString().padStart(2, "0")} AM`);
+        }
+        else if (hours < 12) {
+        console.log(`${hours}:${minutes.toString().padStart(2, "0")} AM`);
+        }
+        else if (hours === 12) {
+        console.log(`12:${minutes.toString().padStart(2, "0")} PM`);
+        }
+        else {
+        console.log(`${hours - 12}:${minutes.toString().padStart(2, "0")} PM`);
+        }
+    </script>
+        
+
+//Task 9 Write a program that takes a calendar year in YYYY format in a variable. Check & notify the user whether it is a leap year or not.
+
+    <script>
+        let year = parseInt(prompt("Enter a year (YYYY):"));
+
+        if (year % 400 === 0) {
+        console.log(year + " is a leap year.");
+        }
+        else if (year % 100 === 0) {
+        console.log(year + " is not a leap year.");
+        }
+        else if (year % 4 === 0) {
+        console.log(year + " is a leap year.");
+        }
+        else {
+        console.log(year + " is not a leap year.");
+        }
+    </script>
+        
+
+//Task 10 Write a program that a. Store correct password in a JS variable. b. Asks user to enter his/her password c. Validate the two passwords:
+	  i. Check if user has entered password. If not, then give message “ Please enter your password” ii. Check if both passwords are same. If they are same,
+	  show message “Correct! The password you entered matches the original password”. Show “Incorrect password” otherwise.
+
+    <script>
+        var correctPassword = "mypassword123";
+
+        var userPassword = prompt("Please enter your password");
+
+        if (userPassword === "" || userPassword === null) {
+        alert("Please enter your password");
+        } 
+        else if (userPassword === correctPassword) {
+        alert("Correct! The password you entered matches the original password");
+        } 
+        else {
+        alert("Incorrect password");
+        }
+    </script>
+        
+
+//Task 11 Write a program that adds an else statement to the following script to display “You are not Fahad”
+
+    <script>
+        var firstName = "Ali";
+
+        if (firstName === "Fahad") {
+        document.write("Hello Fahad!");
+        } else {
+        document.write("You are not Fahad");
+        }
+    </script>
+        
+
+//Task 12 This if/else statement does not work. Try to fix it:
+
+    <script>
+        var greeting;
+	    var hour = 13;
+
+	    if (hour < 18) {
+    	greeting = "Good day";
+	    } else {
+    	greeting = "Good evening";
+        }
+    </script>
+	
+
+
+//Task 13 Write a JavaScript program that accept two integers and display the larger. Also show if the two integers are equal.
+
+<script>
+    var num1 = parseInt(prompt("Enter first number"));
+	var num2 = parseInt(prompt("Enter second number"));
+
+	if (num1 > num2) {
+    	alert(num1 + " is larger");
+	} else if (num2 > num1) {
+    	alert(num2 + " is larger");
+	} else {
+    	alert("Both numbers are equal");
+	}
+</script>
+	
+//Task 14 Write a program that takes input a number from user & state whether the number is positive, negative or zero.
+
+<script>
+    var number = parseInt(prompt("Enter a number"));
+
+	if (number > 0) {
+    	alert("The number is positive");
+	} else if (number < 0) {
+    	alert("The number is negative");
+	} else {
+    	alert("The number is zero");
+	}
+</script>
+	
+//Task 15 Write a program that stores value in a variable & tell whether the type of that variable is a "number", "string", "boolean" or “undefined”
+
+<script>
+    var value;
+	alert("The type of the variable is: " + typeof value);
+</script>
+	
+
+//Task 16 Write a program that takes a character (i.e. string of length 1) and returns true if it is a vowel, false otherwise.
+
+<script>
+    var char = prompt("Enter a single character").toLowerCase();
+
+	if (char === "a" || char === "e" || char === "i" || char === "o" || char === "u") {
+    	alert(true);
+	} else {
+    	alert(false);
+	}
+</script>
+	
+
+//Task 17 Use a switch statement to rewrite the following JavaScript code. Prompt the user for the number of a month rather than setting it to 8:
+
+<script>
+    var month = parseInt(prompt("Enter month number (1-12)"));
+
+	switch (month) {
+    	case 1: alert("January"); break;
+    	case 2: alert("February"); break;
+    	case 3: alert("March"); break;
+    	case 4: alert("April"); break;
+    	case 5: alert("May"); break;
+    	case 6: alert("June"); break;
+    	case 7: alert("July"); break;
+    	case 8: alert("August"); break;
+    	case 9: alert("September"); break;
+    	case 10: alert("October"); break;
+    	case 11: alert("November"); break;
+    	case 12: alert("December"); break;
+    	default: alert("Invalid month number");
+	}
+</script>
+	
+
+//Task 18 Use a conditional (ternary) operator for this exercise: If the variable age is a value below 18, the value of the variable voteable should be "Too young", otherwise the value of voteable should be "Old enough".
+
+<script>
+    var age = parseInt(prompt("Enter your age"));
+	var voteable = (age < 18) ? "Too young" : "Old enough";
+
+	alert(voteable);
+</script>
+	
+						<!-- //Chapter # 14-17 assignment -->
+
+//Task 1 Declare an empty array using JS literal notation to store student names in future.
+
+<script>
+    var studentNames = [];
+</script>
+	
+
+//Task 2 Declare an empty array using JS object notation to store student names in future.
+
+<script>
+    var studentNames = new Array();
+</script>
+	
+//Task 3 Declare and initialize a strings array.
+
+<script>
+    var fruits = ["Apple", "Banana", "Mango"];
+</script>
+	
+//Task 4 Declare and initialize a numbers array.
+
+<script>
+    var numbers = [10, 20, 30, 40];
+</script>
+	
+//Task 5 Declare and initialize a boolean array.
+
+<script>
+    var boolArray = [true, false, true, false];
+</script>
+	
+//Task 6 Declare and initialize a mixed array.
+
+<script>
+    var mixedArray = ["Ali", 25, true, null];
+</script>
+	
+//Task 7 Declare and Initialize an array and store available mobile networks in Pakistan.
+
+<script>
+    var mobileNetworks = ["Jazz", "Telenor", "Zong", "Ufone"];
+</script>
+	
+//Task 8 Declare and Initialize an array and store available education qualifications in Pakistan (e.g. SSC, HSC, BCS, BS, BCOM, MS,M. Phil., PhD). Show the listed qualifications in your browser like:
+
+<script>
+    var qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+
+	document.write("<h3>Qualifications:</h3>");
+	for (var i = 0; i < qualifications.length; i++) {
+    	document.write((i + 1) + ") " + qualifications[i] + "<br>");
+	}
+</script>
+	
+//Task 9 Declare and initialize an empty array to store top movies of 2015. Add movies one by one in an array. Display the elements & length of array in your browser. (Use array’s length method)
+
+<script>
+    var movies = [];
+
+	movies.push("Avengers: Age of Ultron");
+	movies.push("Jurassic World");
+	movies.push("Inside Out");
+	movies.push("Furious 7");
+
+	document.write("<h3>Top Movies of 2015</h3>");
+	for (var i = 0; i < movies.length; i++) {
+    	document.write(movies[i] + "<br>");
+	}
+
+	document.write("<br>Length of array: " + movies.length);
+</script>
+	
+//Task 10 Declare and Initialize an array with your favorite cars. Show a. First index of the array b. Car at first index of the array c. Last index of the array d. Car at last index of the array
+
+<script>
+    var cars = ["Audi", "BMW", "Toyota", "Honda"];
+
+	document.write("First index of the array: 0<br>");
+	document.write("Car at first index: " + cars[0] + "<br>");
+	document.write("Last index of the array: " + (cars.length - 1) + "<br>");
+	document.write("Car at last index: " + cars[cars.length - 1]);
+</script>
+	
+//Task 11 Write a program to store 3 student names in an array. Take another array to store score of these three students. Assume that total marks are 500 for each student, display the scores & percentages of students like:
+
+<script>
+    var studentNames = ["Yasir", "Bilal", "Rizwan"];
+	var scores = [420, 380, 450];
+	var totalMarks = 500;
+
+	for (var i = 0; i < studentNames.length; i++) {
+    	var percentage = (scores[i] / totalMarks) * 100;
+    	document.write(
+        "Score of " + studentNames[i] + " is " + scores[i] +
+        ". Percentage: " + percentage + "%<br>"
+    	);
+	}
+</script>
+	
+//Task 12 Initialize an array with color names. Display the array elements in your browser. 
+
+<script>
+    var colors = ["Red", "Green", "Blue", "Yellow"];
+
+	document.write(colors.join("<br>"));
+</script>
+	
+//Task 13 Write a program to store student scores in an array & sort the array in ascending order using Array’s sort method.
+
+<script>
+    var scores = [320, 230, 480, 120];
+
+	scores.sort(function(a, b) {
+    	return a - b;
+	});
+
+	document.write(scores);
+</script>
+	
+//Task 14 Write a program to sort the below mentioned array: var fruits = [“strawberry”, “apple”, “orange”, “banana”];
+
+<script>
+    var fruits = ["strawberry", "apple", "orange", "banana"];
+
+	fruits.sort();
+
+	document.write(fruits);
+</script>
+	
+//Task 15 Write a program to initialize an array with city names. Copy 3 array elements from cities array to selectedCities array.
+
+<script>
+    var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+	var selectedCities = cities.slice(0, 3);
+
+	document.write(selectedCities);
+</script>
+	
+ //Task 16 Write a program to create a single string from the below mentioned array: var arr = [“This ”, “ is ”, “ my ”, “ cat”]; (Use array’s join method)
+
+<script>
+    var arr = ["This ", " is ", " my ", " cat"];
+
+	var singleString = arr.join("");
+	document.write(singleString);
+</script>
+	
+//Task 17 Create a new array. Store values one by one in such a way that you can access the values in the order in which they were stored. (FIFO-First In First Out)
+
+<script>
+    var fifo = [];
+
+	fifo.push("Keyboard");
+	fifo.push("Mouse");
+	fifo.push("Printer");
+
+	document.write(fifo.shift() + "<br>");
+	document.write(fifo.shift() + "<br>");
+	document.write(fifo.shift());
+</script>
+	
+//Task 18 Create a new array. Store values one by one in such a way that you can access the values in reverse order. (Last In-First Out)
+
+<script>
+    var lifo = [];
+
+	lifo.push("Keyboard");
+	lifo.push("Mouse");
+	lifo.push("Printer");
+
+	document.write(lifo.pop() + "<br>");
+	document.write(lifo.pop() + "<br>");
+	document.write(lifo.pop());
+</script>
+	
+//Task 19 Write a program to store phone manufacturers (Apple,Samsung, Motorola, Nokia, Sony & Haier) in an array. Display the following dropdown/select menu in your browser using document.write() method:
+
+<script>
+    var phones = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+	document.write("<select>");
+	for (var i = 0; i < phones.length; i++) {
+    	document.write("<option>" + phones[i] + "</option>");
+	}
+	document.write("</select>");
+</script>
+	
+//Task 20 Declare and initialize an empty multidimensional array. (Array of arrays)
+
+<script>
+    var multiArray = [[], [], []];
+
+</script>
+	
+//Task 21 Declare and initialize a multidimensional array representing the following matrix:
+
+<script>
+    var matrix = [
+    	[0, 1, 2, 3],
+    	[1, 0, 1, 2],
+    	[2, 1, 0, 1]
+	];
+
+	for (var i = 0; i < matrix.length; i++) {
+    	document.write(matrix[i].join(" ") + "<br>");
+	}
+</script>
+	
+							<!-- //Chapter # 18-20 assignment -->
+
+//Task 1 Write a program to display the message “Hello World” 5 times in your browser using for loop.
+
+<script>
+    for (var i = 0; i < 5; i++) {
+    	document.write("Hello World<br>");
+	}
+</script>
+	
+//Task 2 Write a program to print numeric counting from 1 to 10.
+
+<script>
+    for (var i = 1; i <= 10; i++) {
+    	document.write(i + "<br>");
+	}
+</script>
+	
+//Task 3 Write a program to print multiplication table of any number using for loop. Table number & length should be taken as an input from user.
+
+<script>
+    var num = parseInt(prompt("Enter a number for multiplication table:"));
+	var length = parseInt(prompt("Enter length of table:"));
+
+	for (var i = 1; i <= length; i++) {
+    	document.write(num + " x " + i + " = " + (num * i) + "<br>");
+	}
+</script>
+	
+//Task 4 You have an array A = [“Nokia”, “Samsung”, “Apple”, “Sony”, “Huawei”] Write each element on new line with the help of for loop.
+
+<script>
+    var A = ["Nokia", "Samsung", "Apple", "Sony", "Huawei"];
+
+	for (var i = 0; i < A.length; i++) {
+    	document.write(A[i] + "<br>");
+	}
+</script>
+	
+//Task 5 Write a program to print items of the following array using for loop: fruits = [“apple”, “banana”, “mango”, “orange”, “strawberry”]
+
+<script>
+    var fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+
+	for (var i = 0; i < fruits.length; i++) {
+    	document.write(fruits[i] + "<br>");
+	}
+</script>
+	
+//Task 6 Write a program to initialize an array of N items by using prompt. Where N is number of items as entered by the user.
+
+<script>
+    var N = parseInt(prompt("How many items do you want to enter?"));
+	var items = [];
+
+	for (var i = 0; i < N; i++) {
+    	items.push(prompt("Enter item " + (i + 1)));
+	}
+
+	document.write("Items: " + items.join(", "));
+</script>
+	
+//Task 7 Generate the following series in your browser. See example output. 
+	 e. Series: 2k, 4k, 6k, 8k, 10k, 12k, 14k, 16k, 18k, 20k
+
+a. Counting: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+	document.write("Counting: ");
+	for (var i = 1; i <= 15; i++) document.write(i + ", ");
+	document.write("<br>");
+
+b. Reverse counting: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 	
+	document.write("Reverse counting: ");
+	for (var i = 10; i >= 1; i--) document.write(i + ", ");
+	document.write("<br>");
+
+c. Even: 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 
+	document.write("Even: ");
+	for (var i = 0; i <= 20; i += 2) document.write(i + ", ");
+	document.write("<br>");
+
+d. Odd: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19 
+	document.write("Odd: ");
+	for (var i = 1; i < 20; i += 2) document.write(i + ", ");
+	document.write("<br>");
+
+e. Series: 2k, 4k, 6k, 8k, 10k, 12k, 14k, 16k, 18k, 20k
+	document.write("Series: ");
+	for (var i = 2; i <= 20; i += 2) document.write(i + "k, ");
+
+//Task 8 You have an array A = [“cake”, “apple pie”, “cookie”, “chips”, “patties”] Write a program to enable “search by user input” in an array.
+	 After searching, prompt the user whether the given item is found in the list or not. Example:
+
+    <script>
+        var A = ["cake", "apple pie", "cookie", "chips", "patties"];
+	    var search = prompt("Enter item to search:");
+
+	    if (A.indexOf(search.toLowerCase()) !== -1 || A.indexOf(search) !== -1) {
+    	alert(search + " is available in the list.");
+	    } else {
+    	alert(search + " is not available in the list.");
+	    }
+    </script>
+
+//Task 9 Write a program to identify the largest number in the given array. A = [24, 53, 78, 91, 12]
+
+<script>
+    var A = [24, 53, 78, 91, 12];
+	var largest = A[0];
+
+	for (var i = 1; i < A.length; i++) {
+    	if (A[i] > largest) largest = A[i];
+	}
+
+	document.write("Largest number is " + largest);
+</script>
+	
+//Task 10 Write a program to identify the smallest number in the given array. A = [24, 53, 78, 91, 12]
+
+<script>
+    var A = [24, 53, 78, 91, 12];
+	var smallest = A[0];
+
+	for (var i = 1; i < A.length; i++) {
+    	if (A[i] < smallest) smallest = A[i];
+	}
+
+	document.write("Smallest number is " + smallest);
+</script>
+	
+//Task 11 Write a program to identify the largest & the smallest number in the given array. A = [24, 53, 78, 91, 12]
+
+<script>
+    var A = [24, 53, 78, 91, 12];
+	var largest = A[0];
+	var smallest = A[0];
+
+	for (var i = 1; i < A.length; i++) {
+    	if (A[i] > largest) largest = A[i];
+    	if (A[i] < smallest) smallest = A[i];
+	}
+
+	document.write("Largest: " + largest + "<br>");
+	document.write("Smallest: " + smallest);
+</script>
+	
+//Task 12 Write a program to print multiples of 5 ranging 1 to 100
+
+<script>
+    for (var i = 5; i <= 100; i += 5) {
+    	document.write(i + ", ");
+	}
+</script>
+	
+//Task 13 You have given the following arrays: var students = ["Ali", "Sami", "Taha", "Inam"]; var scores = [58, 73, 89, 90];Write a program to generate the following HTML table in your browser using JS.
+
+<script>
+    var students = ["Ali", "Samad", "Asad", "owais"];
+	var scores = [58, 73, 89, 90];
+
+	document.write("<table border='1'><tr><th>Student</th><th>Score</th></tr>");
+	for (var i = 0; i < students.length; i++) {
+    	document.write("<tr><td>" + students[i] + "</td><td>" + scores[i] + "</td></tr>");
+	}
+	document.write("</table>");
+</script>
+	
+
+//Task 14 Write a program that prints number from start of the array to desired stop value. Given array: var scores = [12, 45, 3, 22, 34, 50];
+	  (Hint: take stop value from user) E.g. if user gives 3 as input value print 12, 45, 3 if user gives 34 as input value print 12, 45, 3, 22, 34 
+
+    <script>
+        var scores = [12, 45, 3, 22, 34, 50];
+	    var stop = parseInt(prompt("Enter stop value:"));
+
+	    for (var i = 0; i < scores.length; i++) {
+    	document.write(scores[i] + "<br>");
+    	if (scores[i] === stop) break;
+	    }
+    </script>
+	
+//Task 15 You have an array A = [ [1,2,3] , [4,5,6] , [7,8,9] ] Write each element on new line with the help of nested for loops.
+
+<script>
+    var A = [[1,2,3], [4,5,6], [7,8,9]];
+
+	for (var i = 0; i < A.length; i++) {
+    	for (var j = 0; j < A[i].length; j++) {
+        document.write(A[i][j] + " ");
+    	}
+    	document.write("<br>");
+	}
+</script>
+	
+
+//Task 16 Write a program to repeatedly print the value of the variable num which is input by user. Value should be decreasing by 0.5 each time, as long as x Value remains positive.
+
+<script>
+    var num = parseFloat(prompt("Enter a number:"));
+
+	while (num > 0) {
+    	document.write(num + "<br>");
+    	num -= 0.5;
+	}
+</script>
+	
+
+//Task 17 The even/odd reporter Write a for loop that will iterate from 0 to 20. For each iteration, it will check if the current number is even or odd, and report that to the screen (e.g. "2 is even").
+
+<script>
+    for (var i = 0; i <= 20; i++) {
+    	if (i % 2 === 0) {
+        document.write(i + " is even<br>");
+    	} else {
+        document.write(i + " is odd<br>");
+    	}
+	}
+</script>
+	
+
+//Task 18 Write a program to calculate the product of the odd integers from 1 to 7.
+
+<script>
+    var product = 1;
+
+	for (var i = 1; i <= 7; i += 2) {
+    	product *= i;
+	}
+
+	document.write("Product of odd integers from 1 to 7 is " + product);
+</script>
+	
+//Task 19 Write a program that will write out a wedge of stars. The user will enter the initial number of stars, and the program will write out lines of stars where each line has one few star than the previous line. Initial number of stars: 7
+
+<script>
+    var stars = parseInt(prompt("Enter initial number of stars:"));
+
+	for (var i = stars; i > 0; i--) {
+    	document.write("*".repeat(i) + "<br>");
+	}
+</script>
+	
+//Task 20 Write a program to create the following patterns in your browser. Take number of lines as an input.
+
+<script>
+    var lines = parseInt(prompt("Enter number of lines:"));
+
+	for (var i = 1; i <= lines; i++) {
+    	document.write("*".repeat(i) + "<br>");
+	}
+</script>
+	
+</body>
+</html>
